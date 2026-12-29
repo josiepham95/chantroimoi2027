@@ -1,0 +1,12 @@
+{
+"name":"xanh-chan-troi-moi-2027",
+"main":"dist/server/index.js",
+"compatibility_date":"2026-05-15",
+"compatibility_flags":["nodejs_compat"],
+"assets":{"directory":"dist/client"},
+"no_bundle":true,
+"find_additional_modules":true,
+"rules":[{"type":"ESModule","globs":["**/*.js"],"fallthrough":true}],
+"d1_databases":[{"binding":"DB","database_name":"xanh-wishes","database_id":"00000000-0000-4000-8000-000000000000","migrations_dir":"drizzle"}],
+"r2_buckets":[{"binding":"BUCKET","bucket_name":"xanh-photos"}]
+}
